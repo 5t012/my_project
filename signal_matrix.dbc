@@ -1,0 +1,13 @@
+BS_: 500000 : 500000
+
+BO_ 768 ECU_SensorData: 8
+ SG_ ADC_Voltage : 0|16@1+ (0.001,0) [0|3.3] "V" 
+ SG_ ADC_Current : 16|16@1+ (0.001,0) [0|3.3] "A" 
+ SG_ MCU_Temp    : 32|8@1+ (1,0) [0|255] "C"
+
+BO_ 769 ECU_DiagnosticResp: 8 
+ SG_ Diag_SID     : 0|8@1+ (1,0) [0|255] "" 
+ SG_ Diag_Data    : 8|8@1+ (1,0) [0|255] "" 
+
+BO_ 770 ECU_Heartbeat: 1 
+ SG_ Heartbeat_Cnt : 0|8@1+ (1,0) [0|255] ""
